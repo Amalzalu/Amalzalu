@@ -1,6 +1,6 @@
 # Hi, I'm Amal Ihsan A 👋
 
-🎓 Final Year B.Tech CSE (Cybersecurity) @ SRM IST, Chennai | CGPA: 8.01  
+🎓 Final Year B.Tech CSE (Cybersecurity) @ SRM IST, Chennai | CGPA: 8.14 
 🔐 Passionate about Ethical Hacking, DevSecOps & Linux Security  
 🏆 Scored 125/130 in Operation Phantom Shell Linux Hackathon  
 📍 Chennai, India  
